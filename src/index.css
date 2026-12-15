@@ -1,0 +1,10 @@
+@import './styles/tokens.css';
+@import './styles/layout.css';
+@import './styles/welcome.css';
+@import './styles/setup.css';
+@import './styles/session.css';
+@import './styles/modals.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
