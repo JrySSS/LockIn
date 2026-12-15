@@ -58,6 +58,9 @@
   font-weight: 650;
   letter-spacing: -0.04em;
   line-height: 1.06;
+  font-feature-settings: "halt" 1;
+  hanging-punctuation: allow-end;
+  text-wrap: balance;
 }
 
 .apple-hero-subtitle {
@@ -66,6 +69,9 @@
   color: var(--text-secondary);
   font-size: 17px;
   line-height: 1.5;
+  font-feature-settings: "halt" 1;
+  hanging-punctuation: allow-end;
+  text-wrap: balance;
 }
 
 .apple-hero-actions {
@@ -75,6 +81,11 @@
   justify-content: center;
   gap: 12px;
   margin-top: 30px;
+}
+
+.apple-hero-actions .apple-pill-primary,
+.apple-hero-actions .apple-pill-secondary {
+  min-width: 172px;
 }
 
 .apple-pill-primary,
@@ -117,11 +128,15 @@
 .apple-resume-caption {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 7px;
   margin: 18px 0 0;
   color: var(--text-secondary);
   font-size: 12px;
   line-height: 1.5;
+  font-feature-settings: "halt" 1;
+  hanging-punctuation: allow-end;
+  text-wrap: balance;
 }
 
 .apple-hero-stage {
@@ -796,12 +811,18 @@
   font-weight: 650;
   letter-spacing: -0.035em;
   line-height: 1.1;
+  font-feature-settings: "halt" 1;
+  hanging-punctuation: allow-end;
+  text-wrap: balance;
 }
 
 .apple-closing-subtitle {
   margin: 12px 0 28px;
   color: var(--text-secondary);
   font-size: 16px;
+  font-feature-settings: "halt" 1;
+  hanging-punctuation: allow-end;
+  text-wrap: balance;
 }
 
 @media (max-width: 960px) {
