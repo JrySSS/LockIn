@@ -58,9 +58,18 @@
   font-weight: 650;
   letter-spacing: -0.04em;
   line-height: 1.06;
-  font-feature-settings: "halt" 1;
-  hanging-punctuation: allow-end;
   text-wrap: balance;
+}
+
+.zh-mid-punct {
+  display: inline-block;
+  margin-right: -0.35em;
+}
+
+.zh-end-punct {
+  display: inline-block;
+  width: 0;
+  overflow: visible;
 }
 
 .apple-hero-subtitle {

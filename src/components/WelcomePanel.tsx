@@ -22,6 +22,24 @@ interface WelcomePanelProps {
 
 const MODE_ORDER: FocusMode[] = ['GAZE_LOCK', 'PAPER_NO_PHONE', 'WEB_LOCKIN', 'ANCIENT_STUDY']
 
+function renderOpticalText(text: string) {
+  const hasTrailingPeriod = text.endsWith('。')
+  const body = hasTrailingPeriod ? text.slice(0, -1) : text
+  const parts = body.split('，')
+
+  return (
+    <>
+      {parts.map((part, idx) => (
+        <span key={idx}>
+          {part}
+          {idx < parts.length - 1 && <span className="zh-mid-punct">，</span>}
+        </span>
+      ))}
+      {hasTrailingPeriod && <span className="zh-end-punct">。</span>}
+    </>
+  )
+}
+
 function ModeVisualPlate({ mode }: { mode: FocusMode }) {
   if (mode === 'GAZE_LOCK') {
     return (
@@ -190,8 +208,8 @@ export function WelcomePanel({ lastUsedMode, onSelectMode }: WelcomePanelProps) 
             <ShieldCheck size={13} />
             <span>{w.eyebrow}</span>
           </div>
-          <h1 className="apple-hero-title">{w.title}</h1>
-          <p className="apple-hero-subtitle">{w.subtitle}</p>
+          <h1 className="apple-hero-title">{renderOpticalText(w.title)}</h1>
+          <p className="apple-hero-subtitle">{renderOpticalText(w.subtitle)}</p>
 
           <div className="apple-hero-actions">
             <button
@@ -213,7 +231,7 @@ export function WelcomePanel({ lastUsedMode, onSelectMode }: WelcomePanelProps) 
 
           <p className="apple-resume-caption">
             <BookmarkCheck size={14} />
-            <span>{lastUsedMode ? w.resumeNoteSaved(lastModeTitle) : w.resumeNoteFirst}</span>
+            <span>{renderOpticalText(lastUsedMode ? w.resumeNoteSaved(lastModeTitle) : w.resumeNoteFirst)}</span>
           </p>
 
           <div className="apple-hero-stage" aria-hidden="true">
@@ -375,8 +393,8 @@ export function WelcomePanel({ lastUsedMode, onSelectMode }: WelcomePanelProps) 
 
       <section className="apple-band apple-band-closing">
         <div className="apple-container apple-closing-inner">
-          <h2 className="apple-closing-title">{w.closingTitle}</h2>
-          <p className="apple-closing-subtitle">{w.closingSubtitle}</p>
+          <h2 className="apple-closing-title">{renderOpticalText(w.closingTitle)}</h2>
+          <p className="apple-closing-subtitle">{renderOpticalText(w.closingSubtitle)}</p>
           <button
             type="button"
             onClick={() => onSelectMode(targetMode)}
