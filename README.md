@@ -6,7 +6,7 @@
 
 **On-device AI focus lock for deep work — four supervision modes, zero cloud uploads.**
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-lockinbro.site-0A0A0A?style=flat-square&logo=vercel&logoColor=white)](https://lockinbro.site)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-lockinbro.site-0A0A0A?style=flat-square&logo=githubpages&logoColor=white)](https://lockinbro.site)
 [![Deploy](https://github.com/JrySSS/LockIn/actions/workflows/deploy.yml/badge.svg)](https://github.com/JrySSS/LockIn/actions/workflows/deploy.yml)
 ![On-Device](https://img.shields.io/badge/Privacy-0_Bytes_Uploaded-22C55E?style=flat-square)
 ![Languages](https://img.shields.io/badge/UI-EN_%2F_%E4%B8%AD%E6%96%87-1F2937?style=flat-square)
